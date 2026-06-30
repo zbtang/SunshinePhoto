@@ -1,0 +1,34 @@
+{
+  "__version__": "1.0.1",
+  "general": {
+    "designResolution": {
+      "width": 800,
+      "height": 480,
+      "policy": 1
+    },
+    "renderPipeline": "builtin-forward"
+  },
+  "physics": {
+    "gravity": {
+      "x": 0,
+      "y": -313.6
+    },
+    "allowSleep": true,
+    "fixedTimeStep": 0.0166667,
+    "maxSubSteps": 1,
+    "collisionMatrix": {
+      "0": 1,
+      "1": 4,
+      "2": 2
+    },
+    "collisionGroups": [
+      { "index": 1, "name": "PHOTO" },
+      { "index": 2, "name": "CLIP" }
+    ]
+  },
+  "layer": [
+    { "name": "DEFAULT", "value": 1 }
+  ],
+  "sorting-layer": {},
+  "custom_joint_texture_layouts": []
+}

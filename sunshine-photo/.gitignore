@@ -1,0 +1,13 @@
+# Cocos Creator generated
+library/
+temp/
+local/
+build/
+profiles/v2/packages/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    "paths": {}
+  },
+  "include": ["assets/scripts/domain/**/*", "tests/domain/**/*"]
+}

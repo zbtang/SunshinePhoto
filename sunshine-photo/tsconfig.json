@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "module": "ES2015",
+    "strict": true,
+    "skipLibCheck": true,
+    "experimentalDecorators": true,
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "db://*": ["./assets/*"]
+    }
+  },
+  "include": ["assets/scripts/**/*"],
+  "exclude": ["node_modules", "library", "temp", "build"]
+}

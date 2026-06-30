@@ -1,0 +1,19 @@
+{
+  "name": "sunshine-photo",
+  "version": "2.0.0",
+  "description": "晒照片 - Cocos Creator 3.x 跨平台复刻",
+  "creator": {
+    "version": "3.8.3"
+  },
+  "uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "generate-meta": "node tools/generate-meta.mjs",
+    "typecheck:domain": "tsc -p tsconfig.domain.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "vitest": "^2.1.8"
+  }
+}

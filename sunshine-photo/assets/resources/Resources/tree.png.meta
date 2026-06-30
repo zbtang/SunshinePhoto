@@ -1,0 +1,32 @@
+{
+  "ver": "1.0.26",
+  "importer": "image",
+  "imported": true,
+  "uuid": "d86517f6-0479-4527-9d82-caa0d00c8896",
+  "files": [
+    ".png",
+    ".json"
+  ],
+  "subMetas": {
+    "29537": {
+      "importer": "texture",
+      "uuid": "d86517f6-0479-4527-9d82-caa0d00c8896@29537",
+      "displayName": "tree",
+      "id": "29537",
+      "name": "texture"
+    },
+    "ce521": {
+      "importer": "sprite-frame",
+      "uuid": "d86517f6-0479-4527-9d82-caa0d00c8896@ce521",
+      "displayName": "tree",
+      "id": "ce521",
+      "name": "spriteFrame"
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": true,
+    "redirect": "d86517f6-0479-4527-9d82-caa0d00c8896@ce521"
+  }
+}
