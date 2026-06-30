@@ -16,7 +16,15 @@
     "allowSleep": true,
     "fixedTimeStep": 0.0166667,
     "maxSubSteps": 1,
-    "defaultMaterial": "ba21476d-286c-4e57-8b9e-4e9e4e4e4e4e"
+    "collisionMatrix": {
+      "0": 1,
+      "1": 4,
+      "2": 2
+    },
+    "collisionGroups": [
+      { "index": 1, "name": "PHOTO" },
+      { "index": 2, "name": "CLIP" }
+    ]
   },
   "layer": [
     { "name": "DEFAULT", "value": 1 }

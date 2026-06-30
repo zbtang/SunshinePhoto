@@ -125,8 +125,8 @@ Floating → Gone（碰地面）
 |------|------|
 | Creator 无 RopeJoint | DistanceJoint2D + Verlet 视觉绳 |
 | 物理单位偏差 | PhysicsWorldAdapter 集中换算 |
-| 资源 .meta 缺失 | 提供 generate-meta 脚本，首次打开 Creator 自动补全 |
+| 资源 .meta 缺失 | 运行 `npm run generate-meta`，首次打开 Creator 自动补全 |
 
-## 11. 遗留代码
+## 11. 开发与构建
 
-原版 Cocos2d-x 2.0.4 C++ 代码保留于 `legacy/` 目录供参考。
+**必须使用 Cocos Creator 3.8.x 编辑器** 进行预览和平台构建。`npm test` 仅覆盖领域层单元测试。
