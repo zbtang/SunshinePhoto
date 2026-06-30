@@ -1,0 +1,32 @@
+{
+  "ver": "1.0.26",
+  "importer": "image",
+  "imported": true,
+  "uuid": "20f9b5e7-c357-4a61-8094-435548118c71",
+  "files": [
+    ".jpg",
+    ".json"
+  ],
+  "subMetas": {
+    "38ec0": {
+      "importer": "texture",
+      "uuid": "20f9b5e7-c357-4a61-8094-435548118c71@38ec0",
+      "displayName": "photo_2_1",
+      "id": "38ec0",
+      "name": "texture"
+    },
+    "31bd5": {
+      "importer": "sprite-frame",
+      "uuid": "20f9b5e7-c357-4a61-8094-435548118c71@31bd5",
+      "displayName": "photo_2_1",
+      "id": "31bd5",
+      "name": "spriteFrame"
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": false,
+    "redirect": "20f9b5e7-c357-4a61-8094-435548118c71@31bd5"
+  }
+}

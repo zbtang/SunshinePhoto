@@ -1,0 +1,32 @@
+{
+  "ver": "1.0.26",
+  "importer": "image",
+  "imported": true,
+  "uuid": "9d475cd4-1a13-4494-baa2-e082eaacb0b7",
+  "files": [
+    ".png",
+    ".json"
+  ],
+  "subMetas": {
+    "c9179": {
+      "importer": "texture",
+      "uuid": "9d475cd4-1a13-4494-baa2-e082eaacb0b7@c9179",
+      "displayName": "btn_about",
+      "id": "c9179",
+      "name": "texture"
+    },
+    "29e8c": {
+      "importer": "sprite-frame",
+      "uuid": "9d475cd4-1a13-4494-baa2-e082eaacb0b7@29e8c",
+      "displayName": "btn_about",
+      "id": "29e8c",
+      "name": "spriteFrame"
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": true,
+    "redirect": "9d475cd4-1a13-4494-baa2-e082eaacb0b7@29e8c"
+  }
+}

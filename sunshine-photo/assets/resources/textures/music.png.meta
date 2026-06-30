@@ -1,0 +1,32 @@
+{
+  "ver": "1.0.26",
+  "importer": "image",
+  "imported": true,
+  "uuid": "ab539fb5-7201-4403-a297-df2f34c3dacd",
+  "files": [
+    ".png",
+    ".json"
+  ],
+  "subMetas": {
+    "72209": {
+      "importer": "sprite-frame",
+      "uuid": "ab539fb5-7201-4403-a297-df2f34c3dacd@72209",
+      "displayName": "music",
+      "id": "72209",
+      "name": "spriteFrame"
+    },
+    "16edb": {
+      "importer": "texture",
+      "uuid": "ab539fb5-7201-4403-a297-df2f34c3dacd@16edb",
+      "displayName": "music",
+      "id": "16edb",
+      "name": "texture"
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": true,
+    "redirect": "ab539fb5-7201-4403-a297-df2f34c3dacd@72209"
+  }
+}

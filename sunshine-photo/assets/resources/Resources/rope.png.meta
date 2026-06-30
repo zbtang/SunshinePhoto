@@ -1,0 +1,32 @@
+{
+  "ver": "1.0.26",
+  "importer": "image",
+  "imported": true,
+  "uuid": "38d02c46-6b9a-477f-8502-2a9bbcb43ef5",
+  "files": [
+    ".png",
+    ".json"
+  ],
+  "subMetas": {
+    "ea959": {
+      "importer": "texture",
+      "uuid": "38d02c46-6b9a-477f-8502-2a9bbcb43ef5@ea959",
+      "displayName": "rope",
+      "id": "ea959",
+      "name": "texture"
+    },
+    "2a3ce": {
+      "importer": "sprite-frame",
+      "uuid": "38d02c46-6b9a-477f-8502-2a9bbcb43ef5@2a3ce",
+      "displayName": "rope",
+      "id": "2a3ce",
+      "name": "spriteFrame"
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": true,
+    "redirect": "38d02c46-6b9a-477f-8502-2a9bbcb43ef5@2a3ce"
+  }
+}
